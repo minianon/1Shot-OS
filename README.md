@@ -1,17 +1,20 @@
-# Operating System Notes - Last Minute Revision :white_check_mark: 
+# Operating Systems — One-Shot Revision
 
-Here we have last minute revision notes of Operating System. These questions will familiarize you with the most important operating system concepts and help you ace your job interviews :raised_hands:
+Processes and threads, scheduling, synchronization, deadlocks, virtual memory and page replacement.
 
----
+This free revision resource is intended for developers refreshing fundamentals and preparing for technical interviews. Use it as a starting point, then practise examples and consult authoritative documentation for details.
 
-⭐ **Give a star to this repository and follow me for more of such content!**
----
+## How to use this resource
+
+- Read the relevant sections in order, or use GitHub's outline to navigate.
+- Explain each concept in your own words and practise with examples.
+- Revisit the topics you find difficult before your next interview.
 
 ## Most Asked Operating System Interview Questions
 
 ---
 
-<img src="/assets/images/os-interview.png" width="400" height="200">
+<img src="./assets/images/os-interview.png" width="400" height="200">
 
 ### 1) What is an operating system?
 
@@ -30,11 +33,11 @@ According to the functionality that operating Systems provides the types are:
  
 - **Multitasking**: It is a system that allows more efficient use of computer hardware. This system works on more than one task at one time by rapidly switching between various tasks. These systems are also known as time-sharing systems.
 
-<img src="/assets/images/M-OS.png" width="400" height="200">
+<img src="./assets/images/M-OS.png" width="400" height="200">
 
 - **Multiprocessing**: It is a system that allows multiple or various processors in a computer to process two or more different portions of the same program simultaneously. It is used to complete more work in a shorter period of time. 
 
-<img src="/assets/images/Multiprocessing-OS.jpeg" width="400" height="200">
+<img src="./assets/images/Multiprocessing-OS.jpeg" width="400" height="200">
 
 - **Multithreading**: In multithreading you have multiple threads running within a process in interleaved fashion
 
@@ -43,7 +46,7 @@ According to the functionality that operating Systems provides the types are:
 ### 3) What is Kernel? Explain the types of kernel.
 The kernel is basically a computer program usually considered as a central component or module of OS. It is responsible for handling, managing, and controlling all operations of computer systems and hardware. Whenever the system starts, the kernel is loaded first and remains in the main memory. It also acts as an interface between user applications and hardware.
 
-<img src="/assets/images/kernel.png" width="400" height="200">
+<img src="./assets/images/kernel.png" width="400" height="200">
 
 #### Types of Kernel:
 
@@ -61,7 +64,7 @@ Though there are many types of kernels, only two of them are the most popular:
 
 **Operating System**: Operating system is a system program that runs on the computer to provide an interface to the computer user so that they can easily operate on the computer.
 
-<img src="/assets/images/os-kernel.png" width="400" height="200">
+<img src="./assets/images/os-kernel.png" width="400" height="200">
 
 ---
 
@@ -72,7 +75,7 @@ A process is a program in execution. when a program goes to RAM and start runnin
 All the states of process are defined in the image below:
 
 
-<img src="/assets/images/process.png" width="600" height="200">
+<img src="./assets/images/process.png" width="600" height="200">
 
 ---
 
@@ -128,7 +131,7 @@ A scheduling algorithm is a process that is used to improve efficiency by utiliz
 
 Types of Scheduling Algorithm:
 
-<img src="/assets/images/scheduling-algorithms.jpg" width="400" height="200">
+<img src="./assets/images/scheduling-algorithms.jpg" width="400" height="200">
 
 #### 1. First Come First Serve (FCFS): 
 FCFS is the simplest scheduling algorithm. The idea is the process that comes first will scheduled first. FCFS is a non preemptive (when you assign a process to a processor you can't take it back) process. FCFS can cause starvation problems in which the process does not get the proper resources.
@@ -154,7 +157,7 @@ Multilevel queue scheduling is a type of CPU scheduling in which the processes i
 
 When two processes are trying to execute simultaneously and waiting for each other to finish the execution, as they depend on each other, this halt in execution is known as a deadlock. When a deadlock occurs in the program, the system usually freezes.
 
-<img src="/assets/images/deadlock.png" width="400" height="200">
+<img src="./assets/images/deadlock.png" width="400" height="200">
 
 ---
 
@@ -196,7 +199,7 @@ There are two main types of semaphores:
 
 It is an abbreviation for **Mut** ual **Ex** clusion. It is a userspace program object that helps multiple threads to access the same resource, but not simultaneously. The sole purpose of a mutex is to lock a thread with a resource so the other threads can not use the same resource until the first thread finish executing.
 
-<img src="/assets/images/Mutex-diagram.png" width="600" height="200">
+<img src="./assets/images/Mutex-diagram.png" width="600" height="200">
 
 ---
 
@@ -227,7 +230,7 @@ Demand paging is a concept used by a virtual machine. Only a part of the process
 ### 21) What is cache memory?
 It is a volatile computer memory directly attached to the register, which provides high-speed data access to the processor.
 
-<img src="/assets/images/cache.png" width="500" height="200">
+<img src="./assets/images/cache.png" width="500" height="200">
 
 ---
 
@@ -285,31 +288,19 @@ Belady’s anomaly is the name given to the phenomenon where increasing the numb
 #### Solution to fix Belady’s Anomaly:
 Implementing alternative page replacement algo helps eliminate Belady’s Anomaly.. Use of stack based algorithms, such as Optimal Page Replacement Algorithm and Least Recently Used (LRU) algorithm, can eliminate the issue of increased page faults as these algorithms assign priority to pages.
 
----
 
-### Thanks for Reading 
+## Related revision notes
 
-<img src="/assets/images/save.png" width="600" height="200">
-
----
-
-## Sponsor
-
-If you find this helpful, consider supporting me:
-
-
----
+[Database Management Systems](https://github.com/minianon/1Shot-DBMS) · [Computer Networks](https://github.com/minianon/1Shot-CN) · [SQL](https://github.com/minianon/1Shot-SQL) · [Object-Oriented Programming](https://github.com/minianon/1Shot-OOPS)
 
 ## License
-- This project is licensed under the [MIT License](LICENSE).
 
----
+See [LICENSE](LICENSE).
 
-## Stay Connected!
+## About the maintainer
 
-Follow me for more 1-shot revisions and tips to crack jobs & internships like this! 
+I'm [Tushar Bhardwaj](https://minianon.in), known online as Mini Anon. I share developer resources, build products, and mentor developers.
 
-**Find me everywhere →** [link.minianon.in/tusharbhardwaj](https://link.minianon.in/tusharbhardwaj)
+[Portfolio](https://minianon.in) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon)
 
-If my work helps you, you can support it on [GitHub Sponsors](https://github.com/sponsors/minianon) · [Buy me a chai](https://buymeachai.ezee.li/minianon).
-
+[Learning resources and mentorship](https://topmate.io/tusharbhardwaj) · [GitHub Sponsors](https://github.com/sponsors/minianon) · [Buy me a chai](https://buymeachai.ezee.li/minianon)
